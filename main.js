@@ -130,7 +130,20 @@ $(document).ready(function () {
 
 
 
-
+anime.timeline({loop: true})
+  .add({
+    targets: '.letter',
+    scale: [0, 1],
+    duration: 1500,
+    elasticity: 600,
+    delay: (el, i) => 45 * (i+1)
+  }).add({
+    targets: '.logobox',
+    opacity: 0,
+    duration: 1000,
+    easing: "easeOutExpo",
+    delay: 1000
+  });
 
 
 
@@ -159,19 +172,7 @@ headershrink.to('.headerlogo',
 
 
 
-gsap.to(".hero [data-speed]", {
-  y: (i, el) => (1 - parseFloat(el.getAttribute("data-speed"))) * ScrollTrigger.maxScroll(window),
-  ease: "none",
-  scrollTrigger: {
-    triggerElement: ".hero",
-    start: "top top",
-    end: "100% 100%",
-    // markers: true,
-    pin: true,
-    invalidateOnRefresh: true,
-    scrub: 1
-  }
-});
+
 
 gsap.utils.toArray(".homepageabout [data-speed]").forEach(el => {
   gsap.to(el, {

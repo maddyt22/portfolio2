@@ -13,9 +13,10 @@
 }
 
 :root {
-    --pink: #fee6db;
-    --green: #00363e;
-   
+    /* --pink: #fee6db;
+    --green: #00363e; */
+   --pink: #1d1e23;
+   --green: #fff;
 }
 
 *{
@@ -385,22 +386,26 @@ justify-self: flex-end;
 
 
 .herologo {
-    width: 40%;
-    max-width: 500px;
+    width: 98%;
+
     
-    margin: auto;
-   position: absolute;
-   top: 50%;
-   left: 50%;
-   -webkit-transform: translate(-50%, -50%);
-       -ms-transform: translate(-50%, -50%);
-           transform: translate(-50%, -50%);
+  
+ position: relative;
    
     
 }
 .herologo svg {
         width: 100%;
         fill: var(--green);
+        position: relative;
+        display: inline-block;
+  
+        overflow: hidden;
+    }
+
+    .letter{
+      transform-origin: 50% 100%;
+      display: inline-block;
     }
 .mountains {
     width: 100%;
